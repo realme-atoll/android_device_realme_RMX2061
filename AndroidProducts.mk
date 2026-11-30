@@ -5,9 +5,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/aosp_RMX2061.mk
+    $(LOCAL_DIR)/custom_RMX2061.mk
 
 COMMON_LUNCH_CHOICES := \
-    aosp_RMX2061-user \
-    aosp_RMX2061-userdebug \
-    aosp_RMX2061-eng
+    custom_RMX2061-user \
+    custom_RMX2061-userdebug \
+    custom_RMX2061-eng
