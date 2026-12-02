@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lunaris_device_message">realme 6 Pro</string>
+    <string name="lunaris_processor_code_message">Qualcomm Snapdragon 720G</string>
+    <string name="lunaris_battery_type_message">4300 mAh</string>
+    <string name="lunaris_screen_message">6.6-inch FHD+ IPS LCD, 90Hz</string>
+</resources>
