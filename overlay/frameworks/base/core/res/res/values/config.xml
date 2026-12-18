@@ -35,7 +35,7 @@
                 <string ...>M -5,0 L -5,10 L 5,10 L 5,0 Z @dp</string>
          @see https://www.w3.org/TR/SVG/paths.html#PathData
     -->
-    <string name="config_mainBuiltInDisplayCutout">M -544,0 L -544,108 L -287,108 L -287,0 Z</string>
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M 64,22 h 124 a 32,32 0 0 1 0,64 h -124 a 32,32 0 0 1 0,-64 Z @left</string>
 
     <!-- Simplified bounding rectangle used for window/status bar layout and inset bounds. -->
     <string name="config_mainBuiltInDisplayCutoutRectApproximation" translatable="false">M -544,0 L -544,108 L -287,108 L -287,0 Z</string>
