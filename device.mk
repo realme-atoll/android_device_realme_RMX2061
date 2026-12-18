@@ -12,6 +12,11 @@ $(call inherit-product, device/realme/sm7125-common/common.mk)
 # Inherit proprietary targets
 $(call inherit-product-if-exists, vendor/realme/RMX2061/RMX2061-vendor.mk)
 
+# Media profiles are device-specific because public camera IDs map to
+# different sensors on each RMX variant.
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/media/media_profiles_vendor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_vendor.xml
+
 # Apply camera replacements after the stock vendor copy rules.
 ifeq ($(TARGET_INCLUDE_OPLUS_CAMERA),true)
 -include vendor/oplus/camera/profiles/rmx2061/rmx2061.mk

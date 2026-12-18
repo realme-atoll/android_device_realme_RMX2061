@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+         RMX2061 logical cameras (CameraHWConfiguration.config, NumOfLogicalCamera = 8):
+           0: 64MP Main (S5KGW1)
+           1: 16MP Front Main (IMX471)
+           2: 8MP Ultrawide (HI846)
+           3: 12MP Telephoto (S5K3M5SX)
+           4: 2MP Macro (GC2375H)
+           5: 8MP Front Ultrawide (GC8054)
+           6: Rear Main+UW RTB composite (S5KGW1 + HI846)
+           7: Front Main+UW RTB composite (IMX471 + GC8054)
+         Ignore only composite RTB cameras so all 6 physical lenses stay exposed.
+    -->
+    <string-array name="config_ignoredAuxCameraIds">
+        <item>6</item>
+        <item>7</item>
+    </string-array>
+</resources>
