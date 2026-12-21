@@ -10,8 +10,10 @@ $(call inherit-product, device/realme/RMX2061/device.mk)
 # Inherit from those products. Most specific first.
 $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 
+$(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
+
 # Device identifier
-PRODUCT_NAME := aosp_RMX2061
+PRODUCT_NAME := aospa_RMX2061
 PRODUCT_DEVICE := RMX2061
 PRODUCT_BRAND := realme
 PRODUCT_MODEL := realme 6 Pro
