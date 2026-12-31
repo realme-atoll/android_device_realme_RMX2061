@@ -20,3 +20,8 @@ debug.sf.frame_rate_multiple_threshold=0
 ro.vendor.fingerprint.type=side
 ro.vendor.fingerprint.supports_gestures=true
 
+# Project
+ro.separate.soft=19721
+
+# USB
+vendor.usb.product_string=realme 6 Pro
